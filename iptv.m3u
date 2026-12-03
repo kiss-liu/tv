@@ -1,4 +1,5 @@
 #EXTM3U x-tvg-url="https://epg.v1.mk/fy.xml"
+https://freqsyndlin.redbull.com/1723/rbtv/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="嘉佳卡通" tvg-logo="https://gh.650070.xyz/raw.githubusercontent.com/kiss-liu/tv/refs/heads/main/logo/嘉佳卡通.png" group-title="MO测试",嘉佳卡通
 http://123.149.237.211:9003/hls/16/index.m3u8
 #EXTINF:-1 tvg-id="金鹰卡通" tvg-logo="https://gh.650070.xyz/raw.githubusercontent.com/kiss-liu/tv/refs/heads/main/logo/金鹰卡通.png" group-title="MO测试",金鹰卡通
